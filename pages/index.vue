@@ -30,6 +30,9 @@ const plans = await usePublicItems('plans', {
 
       h3.text-2xl Visual Music Language 
       h4.text-lg Education and Research Center
+  .mt-4.flex.flex-wrap.items-end.bg-orange-200.bg-op-20.dark-bg-orange-400.dark-bg-op-20(style="flex: 1 1 100%")
+      p.p-16.text-2xl We have moved to <a href="https://school.chromatone.center" class="underline">school.chromatone.center</a> - first course is ready for enrollment!
+  
 
   .flex.flex-wrap.gap-4.p-6(style="flex: 1 1 600px")
     NuxtLink.w-full.text-4xl(to="/programs/") Programs 
